@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>我的个人介绍</title>
+  <meta name="description" content="一个简洁优雅的个人介绍单页网站模板，包含关于我、技能、项目与联系表单。" />
+  <link rel="stylesheet" href="/myweb/style.css"/>
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">
+        <span class="logo-badge" aria-hidden="true"></span>
+        <span>我的主页</span>
+      </div>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#about">关于我</a>
+        <a href="#skills">技能</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+        <button class="btn" id="themeToggle" type="button" aria-label="切换主题">🌓 主题</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-card">
+        <h1 class="title">你好，我是 <span style="background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;">你的名字</span></h1>
+        <p class="subtitle">Java / 前端爱好者 · 热衷于构建简洁、稳定、可扩展的应用。当前聚焦于 <strong>Spring Boot</strong> 与 <strong>Vue</strong> 全栈开发。</p>
+        <div class="hero-cta">
+          <a class="btn brand" href="#projects">🚀 查看项目</a>
+          <a class="btn" href="#contact">✉️ 联系我</a>
+          <a class="btn" href="./resume.pdf" download>📄 下载简历</a>
+        </div>
+        <div class="chip-row">
+          <span class="chip">可全职/实习</span>
+          <span class="chip">坐标：广州 / 远程</span>
+          <span class="chip">回复速度快</span>
+        </div>
+      </div>
+      <div class="profile">
+        <figure class="avatar" aria-label="个人头像">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=900&auto=format&fit=crop" alt="头像占位图，可替换为你的头像" />
+          <figcaption class="status-badge">正在找机会 ✨</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我 -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>关于我</h2>
+      <p class="lead">我是软件工程方向的开发者，熟悉 <strong>Java</strong>、<strong>Spring Boot</strong>、<strong>MySQL</strong> 与 <strong>Vue 组合式 API</strong>。喜欢将复杂问题抽象为简单模块，用清晰的接口与合理的数据结构解决实际业务需求。</p>
+      <div class="chip-row">
+        <span class="chip">Spring Boot</span>
+        <span class="chip">MyBatis</span>
+        <span class="chip">Redis / JWT</span>
+        <span class="chip">Vue 3</span>
+        <span class="chip">Element Plus</span>
+        <span class="chip">RESTful API</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技能 -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2>核心技能</h2>
+      <div class="skills" role="list">
+        <div class="skill" role="listitem">
+          <div class="skill-head"><span>Java / Spring Boot</span><span>熟练</span></div>
+          <div class="bar"><i style="width:86%"></i></div>
+        </div>
+        <div class="skill" role="listitem">
+          <div class="skill-head"><span>Vue 3 / 前端工程化</span><span>熟练</span></div>
+          <div class="bar"><i style="width:80%"></i></div>
+        </div>
+        <div class="skill" role="listitem">
+          <div class="skill-head"><span>MySQL / 索引与SQL</span><span>良好</span></div>
+          <div class="bar"><i style="width:72%"></i></div>
+        </div>
+        <div class="skill" role="listitem">
+          <div class="skill-head"><span>Redis / 缓存与会话</span><span>良好</span></div>
+          <div class="bar"><i style="width:70%"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 项目 -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>代表项目</h2>
+      <p class="lead">以下项目包含后台管理、内容平台与小游戏等方向，更多内容可在面试中演示源码与部署。</p>
+      <div class="card-grid">
+        <article class="card">
+          <h3>高校头条内容平台</h3>
+          <p>Spring Boot + Vue 实现用户、帖子、评论、关注等模块，支持数据可视化与权限控制。</p>
+          <div class="tag-row">
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Vue 3</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>智能数据分析平台</h3>
+          <p>接入 MQ 与 AIGC 能力，优化响应时间与资源占用，支持图表报表与权限分级。</p>
+          <div class="tag-row">
+            <span class="tag">消息队列</span>
+            <span class="tag">AIGC</span>
+            <span class="tag">可视化</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>小游戏合集（移动端）</h3>
+          <p>若干轻度 H5 小游戏与 Unity 项目，适配移动端触控交互，支持离线资源加载。</p>
+          <div class="tag-row">
+            <span class="tag">H5</span>
+            <span class="tag">Unity</span>
+            <span class="tag">性能优化</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系我 -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <form id="contactForm" novalidate>
+        <h2>联系我</h2>
+        <p class="lead">有合作或内推机会？欢迎邮件或表单留言，我会尽快回复。</p>
+        <div class="row">
+          <div>
+            <label for="name">称呼</label>
+            <input id="name" name="name" placeholder="例如：李同学" required />
+          </div>
+          <div>
+            <label for="email">邮箱</label>
+            <input id="email" name="email" type="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div style="margin-top:12px;">
+          <label for="message">留言</label>
+          <textarea id="message" name="message" placeholder="想合作的方向、岗位或项目…" required></textarea>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; margin-top:14px;">
+          <button class="btn brand" type="submit">发送消息</button>
+          <span id="formStatus" style="font-size:13px; color:var(--muted)">表单为演示用，不会实际发送。</span>
+        </div>
+      </form>
+
+      <aside class="aside">
+        <h2 style="margin-top:0">更多方式</h2>
+        <ul class="list">
+          <li>📮 邮箱：<a href="mailto:you@example.com">you@example.com</a></li>
+          <li>🐙 GitHub：<a href="#" rel="noopener">github.com/your-id</a></li>
+          <li>💼 LinkedIn：<a href="#" rel="noopener">linkedin.com/in/your-id</a></li>
+          <li>📱 WeChat：your-wechat-id</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="year"></span> 你的名字 · 保留所有权利</div>
+  </footer>
+
+  <button class="btn to-top" id="toTop" aria-label="返回顶部">⬆️ 返回顶部</button>
+
+  <script>
+    // 主题切换
+    const themeToggle = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    const themeKey = 'site-theme';
+    function applyTheme(theme) {
+      if (theme === 'light') root.classList.add('light');
+      else root.classList.remove('light');
+    }
+    applyTheme(localStorage.getItem(themeKey));
+
+    themeToggle.addEventListener('click', () => {
+      const isLight = root.classList.toggle('light');
+      localStorage.setItem(themeKey, isLight ? 'light' : 'dark');
+    });
+
+    // 平滑滚动（对支持的浏览器生效）
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href');
+        if (id.length > 1) {
+          e.preventDefault();
+          document.querySelector(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // 返回顶部按钮
+    const toTop = document.getElementById('toTop');
+    const toggleTopBtn = () => {
+      if (window.scrollY > 240) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    };
+    toggleTopBtn();
+    window.addEventListener('scroll', toggleTopBtn);
+    toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // 表单校验（演示）
+    const form = document.getElementById('contactForm');
+    const status = document.getElementById('formStatus');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const name = (data.get('name') || '').trim();
+      const email = (data.get('email') || '').trim();
+      const message = (data.get('message') || '').trim();
+
+      if (!name || !email || !message) {
+        status.textContent = '请完整填写所有字段～';
+        status.style.color = '#e36a6a';
+        return;
+      }
+      const ok = /\S+@\S+\.\S+/.test(email);
+      if (!ok) {
+        status.textContent = '邮箱格式不太对哦～';
+        status.style.color = '#e36a6a';
+        return;
+      }
+
+      status.textContent = '已收到！这只是演示，不会实际发送。';
+      status.style.color = 'var(--muted)';
+      form.reset();
+    });
+
+    // 年份
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
